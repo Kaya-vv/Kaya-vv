@@ -1,6 +1,6 @@
 # Kaya van Vliet
 
-I’m a freelance web developer at [Websharp](https://websharp.nl). I build WordPress and WooCommerce integrations, and I work on the tools chess players use to train and analyse games at ChessDojo.
+I’m a freelance web developer at Websharp. I build WordPress and WooCommerce integrations, and I work on the tools chess players use to train and analyse games at ChessDojo.
 
 ## Selected work
 
@@ -12,4 +12,3 @@ Built configurable side panels for the analysis board, so players can pick what 
 
 **TrackSharp · Server-side tracking for WooCommerce**  
 Built and published a plugin that sends conversion events from WooCommerce to Meta, GA4 and Google Ads. [WordPress plugin →](https://wordpress.org/plugins/tracksharp/) · [Source code →](https://github.com/Kaya-vv/tracksharp-free)
-don
