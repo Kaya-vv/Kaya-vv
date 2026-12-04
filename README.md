@@ -1,14 +1,14 @@
 # Kaya van Vliet
 
-I’m a freelance web developer at Websharp. I build WordPress and WooCommerce integrations, and I work on the tools chess players use to train and analyse games at ChessDojo.
+I’m a freelance web developer at Websharp. I build WordPress and WooCommerce integrations, with a focus on making different systems work together reliably.
 
 ## Selected work
 
-**ChessDojo · Monthly federation ratings**  
-Replaced FIDE website scraping with scheduled rating-list imports backed by DynamoDB. The change also added failure monitoring and a way to rerun imports when something goes wrong. [Merged pull request →](https://github.com/jackstenglein/chess-dojo/pull/2543)
+### TrackSharp · Creator
 
-**ChessDojo · Game analysis workspace**  
-Built configurable side panels for the analysis board, so players can pick what goes on either side and open two independent database explorers at once. [Merged pull request →](https://github.com/jackstenglein/chess-dojo/pull/2403)
+I built and published a WooCommerce plugin that sends conversion events from the server to Meta, GA4 and Google Ads. [WordPress plugin](https://wordpress.org/plugins/tracksharp/) · [Source code](https://github.com/Kaya-vv/tracksharp-free)
 
-**TrackSharp · Server-side tracking for WooCommerce**  
-Built and published a plugin that sends conversion events from WooCommerce to Meta, GA4 and Google Ads. [WordPress plugin →](https://wordpress.org/plugins/tracksharp/) · [Source code →](https://github.com/Kaya-vv/tracksharp-free)
+### ChessDojo · Contributor
+
+- **[Monthly federation ratings](https://github.com/jackstenglein/chess-dojo/pull/2543):** Replaced FIDE website scraping with scheduled rating-list imports backed by DynamoDB, with failure monitoring and a way to rerun imports.
+- **[Game analysis workspace](https://github.com/jackstenglein/chess-dojo/pull/2403):** Built configurable panels for the analysis board so players can choose what goes on each side and open two independent database explorers at once.
